@@ -1,0 +1,17 @@
+rootProject.name = "HospitalRestApi"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
